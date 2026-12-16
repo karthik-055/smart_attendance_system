@@ -8,16 +8,13 @@ __pycache__/
 *.pyc
 
 # Personal face images
-dataset/
-people/
+
 
 # Attendance records
-attendance.json
-attendance.xlsx
-*.csv
+
 
 # Trained biometric models
-model/
+
 
 # VS Code settings
 .vscode/

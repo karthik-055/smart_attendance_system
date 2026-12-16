@@ -1,0 +1,8 @@
+0	giri
+1	gowtham
+2	karthik
+3	karthikk
+4	karthikkk
+5	megha
+6	moksha
+7	siddu

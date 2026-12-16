@@ -1,0 +1,15 @@
+{
+    "people":[
+
+        {
+            "name": "John Doe",
+            "attendance": "28",
+            "photo":"C:\\Users\\Admin\\OneDrive\\Desktop\\Smart_Late_Entry\\people\\john"
+        },
+        {
+            "name": "Jane Smith",
+            "attendance": "30",
+            "photo":"C:\\Users\\Admin\\OneDrive\\Desktop\\Smart_Late_Entry\\people\\jane"
+        }
+    ]
+}
